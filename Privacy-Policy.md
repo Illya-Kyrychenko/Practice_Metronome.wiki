@@ -1,1 +1,0 @@
-Practice Metronome does not collect any information.
